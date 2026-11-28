@@ -5,7 +5,7 @@
 ## วิธีติดตั้งภาษาไทยผ่าน Add Locale
 
 1. เปิดโปรแกรม **BCSFE**
-2. ไปที่เมนู **Config** > **Language** (หรือเลือก **Add Locale**)
+2. ไปที่เมนู **Edit config** > **Language** > **Add Locale**
 3. กรอกลิงก์ Git Repository ด้านล่างนี้:
    ```
    https://github.com/Nightzsensei/bcsfe-locale-th.git
