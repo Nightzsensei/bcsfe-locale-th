@@ -10,5 +10,5 @@
    ```
    https://github.com/Nightzsensei/bcsfe-locale-th.git
    ```
-4. เลือกใช้งานภาษาไทย (`th`)
+4. เลือกใช้งานภาษาไทย (`ext-Nightzsensei-th`)
 5. รีสตาร์ทโปรแกรมเพื่อให้การเปลี่ยนภาษาทั้งหมดมีผล
